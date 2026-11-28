@@ -216,7 +216,7 @@ export function isFreeTierWhitelistedApp(app: {
 }
 
 export const TIER_PERMISSIONS: Record<PlanTier, string[]> = {
-  free: ['sandbox_apps', 'ad_trial_5_daily'],
+  free: ['sandbox_apps', 'ad_trial_4_daily'],
   pro: [
     'sandbox_apps',
     'real_apps',
