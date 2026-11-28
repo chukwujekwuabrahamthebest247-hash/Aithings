@@ -27,6 +27,7 @@ import {
   MONTHLY_TOKEN_LIMITS,
   TOPUP_15M_DOLLARS,
   TOPUP_15M_TOKENS,
+  EXTRA_IP_ADDON_DOLLARS,
   VM_TOKEN_BURN_RATES,
   normalizePlanTier as normalizePlanTierCanonical,
   getPermissionsForTier,
