@@ -363,6 +363,17 @@ export const TOKEN_TOPUP_15M_PACK: TokenRolloverTopupPack = {
     'Adds 15,000,000 rollover tokens to your unified balance for AI runs & Cloud VMs (300 Android mins · 150 Linux · 60 Windows · 20 iOS). Buy anytime — never expires.',
 };
 
+export const TOKEN_EXTRA_IP_ADDON_PACK = {
+  id: 'pack_extra_ip' as const,
+  name: '+1 Dedicated Residential IP & Concurrent VM Slot',
+  badge: 'ANTI-BAN RESIDENTIAL IP · +1 CONCURRENT AGENT',
+  priceUsd: EXTRA_IP_ADDON_DOLLARS,
+  extraIpSlots: 1,
+  description:
+    'Adds 1 dedicated residential IP proxy + 1 extra concurrent VM/fleet slot to your account so you can run more outreach agents simultaneously without bans.',
+};
+
+
 export const TOKEN_TOPUP_PACKAGES: TokenTopupPackage[] = [
   {
     id: 'pack_pro',
