@@ -29,8 +29,8 @@ export const APP_INSTALL_TOKEN_COST = 25_000;
 export const PROMPT_PLANNING_TOKEN_COST = 5_000;
 export const EXECUTION_STEP_TOKEN_COST = 1_500;
 
-// Free Tier Website Automation Daily Limits (Chrome + Qwen, 5 tasks/UTC day, max 15 steps/task)
-export const FREE_DAILY_WEBSITE_RUNS_LIMIT = 5;
+// Free Tier Website Automation Daily Limits (Chrome + Qwen, 4 ad-supported tasks/UTC day, max 15 steps/task)
+export const FREE_DAILY_WEBSITE_RUNS_LIMIT = 4;
 export const FREE_WEBSITE_RUN_MAX_STEPS = 15;
 // Free Tier Ad-Supported Trial Limits (aliases kept for compatibility)
 export const FREE_DAILY_AD_RUNS_LIMIT = FREE_DAILY_WEBSITE_RUNS_LIMIT;
