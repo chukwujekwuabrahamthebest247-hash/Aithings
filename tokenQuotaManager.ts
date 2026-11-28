@@ -570,7 +570,7 @@ export async function startFreeWebsiteAutomationRun(): Promise<{
         code: 'FREE_DAILY_LIMIT_REACHED',
         error:
           data?.error ||
-          "You've reached today's limit of 5 free website automations. Upgrade to Pro+ to continue.",
+          "You've reached today's limit of 4 free website automations. Upgrade to Pro+ to continue.",
       };
     }
 
