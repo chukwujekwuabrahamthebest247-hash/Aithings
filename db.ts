@@ -277,7 +277,7 @@ export function getMaxInstalledAppsForDbTier(tier: DbPlanTier | string | undefin
 }
 
 export const DB_TIER_PERMISSIONS: Record<DbPlanTier, string[]> = {
-  free: ['sandbox_apps', 'ad_trial_5_daily'],
+  free: ['sandbox_apps', 'ad_trial_4_daily'],
   pro: [
     'sandbox_apps',
     'real_apps',
